@@ -1,0 +1,6 @@
+/* Keep a growing collection list usable without changing the monochrome theme. */
+.sidebar .collection-nav{min-height:80px;max-height:calc(100vh - 505px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#d4d4d8 transparent;overscroll-behavior:contain;flex-shrink:1}
+.sidebar .collection-nav>button{flex-shrink:0}
+.sidebar .sidebar-bottom{flex-shrink:0;padding-top:18px}
+.sidebar .brand,.sidebar .collect-button,.sidebar .main-nav,.sidebar .nav-caption{flex-shrink:0}
+@media(max-height:700px){.sidebar{padding-top:20px}.sidebar .brand{padding-bottom:20px}.sidebar .collect-button{margin-bottom:22px}.sidebar .collection-caption{margin-top:20px}.sidebar .collection-nav{max-height:calc(100vh - 450px);min-height:60px}.sidebar .local-profile{padding-top:13px;padding-bottom:13px}.sidebar .footer-nav{padding-bottom:11px}}
